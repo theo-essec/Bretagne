@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Tourism Agent – Profile & Contact</title>
+  <meta name="description" content="Professional profile of your Brittany travel designer: education, experience, leadership and languages. Book a bespoke itinerary across Brittany." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-logo" aria-hidden="true">🌊</span>
+        <span class="brand-text">Brittany Travel</span>
+      </a>
+
+      <nav class="site-nav" role="navigation" aria-label="Main">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+        <ul id="navMenu" class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="content.html">Culture</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About / Agent</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌓</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- “Image 1” at the top -->
+    <section class="hero hero-static" aria-label="Agent Cover">
+      <img class="hero-image" src="assets/img/image-1.jpg" alt="Scenic Brittany view used as the cover image" width="1600" height="900" />
+      <div class="hero-overlay slim">
+        <h1 class="hero-title">Your Tourism Agent</h1>
+        <p class="hero-subtitle">Professional, detail-driven, and passionate about Brittany.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="grid grid-2">
+        <div>
+          <h2>Profile</h2>
+          <p><strong>Name:</strong> Theo Corbin</p>
+          <p><strong>Email:</strong> <a href="mailto:tcorbin.mim2025@london.edu">tcorbin.mim2025@london.edu</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/theo-corbin" target="_blank" rel="noopener">linkedin.com/in/theo-corbin</a></p>
+          <p><strong>Languages:</strong> Native French; Fluent English; Intermediate Mandarin &amp; German; Basic Spanish.</p>
+          <p>I combine strategic training with on-the-ground rigor to design polished, realistic journeys across Brittany — balancing culture, logistics, and memorable experiences.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>At a Glance</h3>
+          <ul class="keyfacts">
+            <li>Global Masters in Management (London Business School &amp; Fudan University) — Merit Scholar, EU-China CSC Scholar (GMAT 740).</li>
+            <li>Dual-Degree BBA (ESSEC Business School &amp; Tongji University) — Excellence Award (ESSEC GPA 4.0/4.0; Tongji GPA 91/100).</li>
+            <li>Experience: National Grid (European Strategy), Tata Group (Strategy Consulting), Ernst &amp; Young (Audit).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Experience</h2>
+
+      <article class="timeline">
+        <div class="timeline-item">
+          <h3>National Grid – European Strategy Team (London, UK)</h3>
+          <p><em>2025</em> — Supported senior leadership with scenarios for offshore wind integration across 5+ interconnector projects; contributed to decisions on €1B+ European investments and evolving EU energy regulation.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Tata Group – Strategy Consulting (London, UK)</h3>
+          <p><em>2025</em> — Student Consultant. Defined 10+ growth levers in chemicals; prioritized sustainability-driven initiatives improving operational efficiency by 15–20%; audited 7 plants for modernization opportunities.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Ernst &amp; Young – Financial Auditor (Paris, France)</h3>
+          <p><em>2023–2024</em> — Conducted audits (TotalEnergies, Suez, Valeo); delivered 100+ workpapers; led 20+ interviews with executives; ensured compliance in SOX environments across industry/defense/oil &amp; gas.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container">
+      <h2>Leadership &amp; Volunteering</h2>
+      <ul class="keyfacts">
+        <li>Chief of Staff, Energy &amp; Environment Club (LBS) — led cross-functional teams and strategic initiatives.</li>
+        <li>Organized a 500+ person consulting event at ESSEC focused on strategy and networking.</li>
+        <li>EMMAUS France — logistics &amp; donation drives supporting social reintegration.</li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <h2>Let’s Plan Your Trip</h2>
+      <p>Tell me your dates, budget, and interests (coastline hikes, historic abbeys, island day trips, seafood markets, fest-noz evenings). I’ll design a 100% tailored plan.</p>
+      <form class="contact-form" action="#" method="post" aria-label="Contact form">
+        <div class="form-grid">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Inquiry</button>
+      </form>
+      <p class="form-note">This demo form is front-end only. Connect it to your preferred backend or a no-code form service.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Brittany Travel.</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="content.html">Culture</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

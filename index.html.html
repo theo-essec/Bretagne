@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discover Brittany (Breizh) – Travel Agency Vibes</title>
+  <meta name="description" content="Explore Brittany, France: rugged coasts, Celtic heritage, lively ports and timeless stone towns. Plan your dream trip with our curated highlights." />
+  <meta name="theme-color" content="#0a3a5e" />
+  <link rel="preload" as="video" href="assets/video/video.mp4" />
+  <link rel="preload" as="image" href="assets/img/image-3.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-logo" aria-hidden="true">🌊</span>
+        <span class="brand-text">Brittany Travel</span>
+      </a>
+
+      <nav class="site-nav" role="navigation" aria-label="Main">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+        <ul id="navMenu" class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="content.html">Culture</a></li>
+          <li><a class="nav-link" href="about.html">About / Agent</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">🌓</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO with autoplaying looped video (“Video 1” = assets/video/video.mp4) -->
+    <section class="hero" aria-label="Brittany Coastal Video">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/img/image-3.jpg">
+        <source src="assets/video/video.mp4" type="video/mp4" />
+        <!-- Fallback text -->
+        Your browser does not support the video tag. Please view our images below.
+      </video>
+      <div class="hero-overlay">
+        <h1 class="hero-title">Brittany, France</h1>
+        <p class="hero-subtitle">Celtic soul, ocean horizons, granite towns — discover Breizh.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="content.html">Explore Breton Culture</a>
+          <a class="btn btn-outline" href="#about-brittany">What &amp; Where is Brittany?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- “Image 3” Breton landscape below the video -->
+    <section id="about-brittany" class="section container">
+      <header class="section-header">
+        <h2>What is Brittany? Where is it?</h2>
+        <p class="lead">Brittany (Breizh) sits in the far northwest of France, bordered by the Atlantic Ocean and the English Channel. It is renowned for its dramatic coastline, medieval towns, lighthouses, and vibrant Celtic heritage.</p>
+      </header>
+
+      <figure class="media-block">
+        <img
+          src="assets/img/image-3.jpg"
+          alt="A sweeping Breton coastal landscape with cliffs, lighthouse and open sea"
+          loading="lazy"
+          width="1600" height="900" />
+        <figcaption>“Image 3” — a Breton landscape. Upload your AI-generated image as <code>/assets/img/image-3.jpg</code>.</figcaption>
+      </figure>
+
+      <div class="grid grid-2">
+        <div>
+          <h3>Territory</h3>
+          <p>Brittany is a peninsula made of four departments — Ille-et-Vilaine, Côtes-d’Armor, Finistère, and Morbihan. Expect rugged granite shores, long sandy beaches, mystical forests, and stone villages steeped in legends.</p>
+        </div>
+        <div>
+          <h3>Cities & Highlights</h3>
+          <ul class="checklist">
+            <li><strong>Rennes</strong> — lively capital with timber-framed streets and culture.</li>
+            <li><strong>Brest</strong> — maritime city facing the Atlantic.</li>
+            <li><strong>Quimper</strong> — Gothic cathedral and faïence pottery.</li>
+            <li><strong>Saint-Malo</strong> — corsair walled city by the sea.</li>
+            <li><strong>Vannes</strong> — medieval heart on the Gulf of Morbihan.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="content.html">Go to Culture (content.html)</a>
+        <a class="btn class="btn btn-secondary" href="about.html">Meet Your Tourism Agent</a>
+      </div>
+    </section>
+
+    <!-- Portrait requirement on landing page -->
+    <section class="section container">
+      <header class="section-header">
+        <h2>Your Host</h2>
+        <p class="lead">Welcome! I’ll help you craft an unforgettable journey through Brittany’s coasts, islands, and historic towns.</p>
+      </header>
+
+      <div class="profile-card">
+        <img class="profile-photo" src="assets/img/portrait.jpg" alt="Portrait of the tourism agent" loading="lazy" width="600" height="600" />
+        <div class="profile-info">
+          <h3>Travel Designer &amp; Guide</h3>
+          <p>I curate immersive itineraries across Brittany — from lighthouse walks and island hops to crêpe workshops and fest-noz nights.</p>
+          <a class="btn btn-outline" href="about.html">View Professional Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Brittany Travel — Made with ❤️ for Breizh.</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="content.html">Culture</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
